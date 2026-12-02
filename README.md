@@ -7,6 +7,7 @@ Projeto acadêmico desenvolvido na disciplina **Empreendedorismo em Sistemas de 
 - **Alterações após a validação:** [docs/entrega-05/alteracoes-pos-validacao.md](docs/entrega-05/alteracoes-pos-validacao.md)
 - **Roteiro da demonstração:** [docs/entrega-05/roteiro-demo.md](docs/entrega-05/roteiro-demo.md)
 - **Aplicação online:** não hospedada; o MVP roda localmente seguindo as instruções abaixo.
+- **Vídeo de apresentação:** [Assista no YouTube](https://youtu.be/oRGvQZePTQw)
 
 ---
 
